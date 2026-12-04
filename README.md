@@ -1,9 +1,21 @@
-# Legend of Dragoon HD contributor assets
+# Legend of Dragoon HD Contributor Assets
 
-Use the **Studio Starter Assets** for Kongol's first field and battle exercises. Extract it at the Studio executable directory. For the expanded character library, extract both **Authoring Assets** ZIPs and the **Battle Animation Library** ZIP at the same root. Their `library` folders merge. Keep project edits under `state`.
+> **Unofficial, noncommercial community asset repository.** Original PS1 game data is never included—contributors supply their own retail game media locally.
 
-The **Player Payloads** ZIP is a separate content-addressed runtime input for engine maintainers. Consult the [engine build guide](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/blob/main/BUILD_AND_PACKAGE.md) for the required companion inputs.
+## Which Asset Archive Do I Need?
 
-- [Asset distribution manifest](CONTRIBUTOR_ASSET_DISTRIBUTION_MANIFEST.json) · [Addition coverage matrix](ADDITION_COVERAGE_MATRIX.csv) · [Normal battle animation inventory](STANDARD_BATTLE_ANIMATION_INVENTORY.csv) · [Prepared clip identities](BATTLE_TIMELINE_IDENTITY_CROSSWALK.csv)
-- [Studio starter workflow](https://github.com/LOD-HD-Remaster/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) · [Academy practice](https://github.com/LOD-HD-Remaster/LOD-HD-Documentation/blob/main/ACADEMY_PRACTICE.md)
-- The manifest identifies origins, license or permission disposition, roles and checksums. Original game data is supplied by each contributor. Review the rights disposition before redistributing a derivative.
+Download from **[Releases](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/releases)**:
+
+| Archive | Size | Who needs it |
+| --- | ---: | --- |
+| **Kongol Starter Assets** (`M3-4B1_STUDIO_STARTER_ASSETS.zip`) | 44 MB | **Everyone starting HD Pose Studio** — extract into the `HD Pose Studio.exe` folder for your first field & battle exercises. |
+| **Authoring Assets Part 1 & 2** (`M3-4B1_AUTHORING_ASSETS_01.zip`, `M3-4B1_AUTHORING_ASSETS_02.zip`) | 1.64 GB + 288 MB | **9-character animators & artists** — extract into the same Studio root (their `library/` folders merge). Keep your edits under `state/`. |
+| **Player Payloads & Packaging Inputs** (`M3-4B1_PLAYER_PAYLOADS.zip`, `M3-4B1_PLAYER_PACKAGING_INPUTS.zip`) | 1.58 GB + 1.5 MB | **Engine maintainers & release builders** — content-addressed inputs for [building Player media](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/blob/main/BUILD_AND_PACKAGE.md). |
+
+## Prepared Battle Animation Timelines (Local Generation — Option A)
+
+Original-game-derived battle animation timelines (`.anim.json`) are **not** distributed as a downloadable ZIP. Contributors generate all **350 prepared timelines** locally from their own extracted NTSC-U retail data using `ExportBattleAnimation` in `Severed-Chains-HD`.
+
+- **[Battle Clip Library Policy & Local Generation Commands](BATTLE_CLIP_LIBRARY_POLICY.md)**
+- **Reference Inventories:** [Addition Coverage Matrix](ADDITION_COVERAGE_MATRIX.csv) · [Battle Timeline Identity Crosswalk](BATTLE_TIMELINE_IDENTITY_CROSSWALK.csv) · [Standard Battle Animation Inventory](STANDARD_BATTLE_ANIMATION_INVENTORY.csv) · [Asset Distribution Manifest](CONTRIBUTOR_ASSET_DISTRIBUTION_MANIFEST.json)
+- **Guides:** [Studio First Steps](https://github.com/LOD-HD-Remaster/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) · [Academy Practice](https://github.com/LOD-HD-Remaster/LOD-HD-Documentation/blob/main/ACADEMY_PRACTICE.md) · [Share a Correction](https://github.com/LOD-HD-Remaster/LOD-HD-Documentation/blob/main/CONTRIBUTING.md)
